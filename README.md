@@ -61,7 +61,7 @@
   <tr>
     <td align="left" nowrap><a href="https://github.com/inha-united-athome"><b>Inha-United@home</b></a><br><sub>RoboCup@Home · Inha University</sub></td>
     <td align="left">ROS 2 stack of a dual-arm omni-wheel mobile manipulator<br><sub>Base hardware · Nav2 · control center · serving behavior trees · 28 merged PRs</sub></td>
-    <td align="center"><a href="https://inha-united.github.io/Home2026/"><img src="https://img.shields.io/badge/Team_site-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Team site" /></a></td>
+    <td align="center"><a href="https://inha-united-athome.github.io/Home/"><img src="https://img.shields.io/badge/Team_site-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Team site" /></a></td>
   </tr>
 </table>
 
