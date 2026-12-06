@@ -55,12 +55,12 @@
 <table>
   <tr>
     <th width="27%" align="left">Team</th>
-    <th width="59%" align="left">What I do<img src="https://raw.githubusercontent.com/Patrick-SCH03/Patrick-SCH03/output/cards/3-stats.svg" width="2000" height="0" align="right" alt="" /></th>
+    <th width="59%" align="left">Competition<img src="https://raw.githubusercontent.com/Patrick-SCH03/Patrick-SCH03/output/cards/3-stats.svg" width="2000" height="0" align="right" alt="" /></th>
     <th width="14%" align="center">Links</th>
   </tr>
   <tr>
     <td align="left" nowrap><a href="https://github.com/inha-united-athome"><b>Inha-United@home</b></a><br><sub>RoboCup@Home · Inha University</sub></td>
-    <td align="left">ROS 2 stack of a dual-arm omni-wheel mobile manipulator<br><sub>Base hardware · Nav2 · control center · serving behavior trees · 28 merged PRs</sub></td>
+    <td align="left"><b>RoboCup@Home 2027</b> · Nuremberg, Germany</td>
     <td align="center"><a href="https://inha-united-athome.github.io/Home/"><img src="https://img.shields.io/badge/Team_site-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Team site" /></a></td>
   </tr>
 </table>
